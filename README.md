@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Kalpana2204/leetcode-/tree/master/0001-two-sum) |
+| [0016-3sum-closest](https://github.com/Kalpana2204/leetcode-/tree/master/0016-3sum-closest) |
 | [0042-trapping-rain-water](https://github.com/Kalpana2204/leetcode-/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Kalpana2204/leetcode-/tree/master/0053-maximum-subarray) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Kalpana2204/leetcode-/tree/master/0084-largest-rectangle-in-histogram) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/Kalpana2204/leetcode-/tree/master/0016-3sum-closest) |
 | [0042-trapping-rain-water](https://github.com/Kalpana2204/leetcode-/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/Kalpana2204/leetcode-/tree/master/0141-linked-list-cycle) |
 | [0283-move-zeroes](https://github.com/Kalpana2204/leetcode-/tree/master/0283-move-zeroes) |
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/Kalpana2204/leetcode-/tree/master/0016-3sum-closest) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Kalpana2204/leetcode-/tree/master/0628-maximum-product-of-three-numbers) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kalpana2204/leetcode-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
