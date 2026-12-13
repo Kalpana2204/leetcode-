@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Kalpana2204/leetcode-/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/Kalpana2204/leetcode-/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Kalpana2204/leetcode-/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/Kalpana2204/leetcode-/tree/master/0070-climbing-stairs) |
 | [0415-add-strings](https://github.com/Kalpana2204/leetcode-/tree/master/0415-add-strings) |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Kalpana2204/leetcode-/tree/master/0001-two-sum) |
 | [0016-3sum-closest](https://github.com/Kalpana2204/leetcode-/tree/master/0016-3sum-closest) |
 | [0042-trapping-rain-water](https://github.com/Kalpana2204/leetcode-/tree/master/0042-trapping-rain-water) |
+| [0048-rotate-image](https://github.com/Kalpana2204/leetcode-/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Kalpana2204/leetcode-/tree/master/0053-maximum-subarray) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Kalpana2204/leetcode-/tree/master/0084-largest-rectangle-in-histogram) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Kalpana2204/leetcode-/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Kalpana2204/leetcode-/tree/master/0048-rotate-image) |
 | [0200-number-of-islands](https://github.com/Kalpana2204/leetcode-/tree/master/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/Kalpana2204/leetcode-/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Kalpana2204/leetcode-/tree/master/1091-shortest-path-in-binary-matrix) |
