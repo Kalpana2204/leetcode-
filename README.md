@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Kalpana2204/leetcode-/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/Kalpana2204/leetcode-/tree/master/0141-linked-list-cycle) |
 | [0283-move-zeroes](https://github.com/Kalpana2204/leetcode-/tree/master/0283-move-zeroes) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Kalpana2204/leetcode-/tree/master/0345-reverse-vowels-of-a-string) |
 | [0876-middle-of-the-linked-list](https://github.com/Kalpana2204/leetcode-/tree/master/0876-middle-of-the-linked-list) |
 ## Hash Table
 |  |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Kalpana2204/leetcode-/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/Kalpana2204/leetcode-/tree/master/0020-valid-parentheses) |
 | [0257-binary-tree-paths](https://github.com/Kalpana2204/leetcode-/tree/master/0257-binary-tree-paths) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Kalpana2204/leetcode-/tree/master/0345-reverse-vowels-of-a-string) |
 | [0415-add-strings](https://github.com/Kalpana2204/leetcode-/tree/master/0415-add-strings) |
 ## Prefix Sum
 |  |
